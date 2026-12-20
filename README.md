@@ -125,8 +125,3 @@ Every request is logged when the response finishes:
 ## Testing
 
 Import `postman/assignment1.postman_collection.json` into Postman. It contains one request for each of the 7 endpoints and 4 error cases (invalid JSON, validation error, 404, 405). Run "Create expense" first: it saves the new id into the `expenseId` collection variable, which the other requests use.
-
-## AI usage statement
-
-<!-- Write this honestly before you submit. For example: -->
-I used Claude (Anthropic) to help plan the project structure, draft the code and README, and prepare for the defense. I reviewed, tested and can explain every part of the code.
