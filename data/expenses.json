@@ -1,0 +1,55 @@
+[
+  {
+    "id": "51ac2375-9dd7-4416-bf42-13e01ac56756",
+    "description": "Lunch at the university canteen",
+    "amount": 2500,
+    "category": "food",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T09:00:00.000Z",
+    "updatedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "780581bf-cdf0-4884-abaf-d6a50d12699f",
+    "description": "Bus card top-up",
+    "amount": 3000,
+    "category": "transport",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-15T09:07:00.000Z",
+    "updatedAt": "2026-12-15T09:07:00.000Z"
+  },
+  {
+    "id": "9a0dfdfd-c512-4c53-a0f8-f67334a0a5da",
+    "description": "Groceries for the week",
+    "amount": 14800,
+    "category": "food",
+    "date": "2026-12-15",
+    "createdAt": "2026-12-16T09:14:00.000Z",
+    "updatedAt": "2026-12-16T09:14:00.000Z"
+  },
+  {
+    "id": "e89a44dd-6ca5-4df8-bffa-235ebd3f50ad",
+    "description": "Mobile internet plan",
+    "amount": 4990,
+    "category": "utilities",
+    "date": "2026-12-16",
+    "createdAt": "2026-12-17T09:21:00.000Z",
+    "updatedAt": "2026-12-17T09:21:00.000Z"
+  },
+  {
+    "id": "5be57c2e-1a6c-4c40-9e18-7ce95a11398d",
+    "description": "Cinema ticket",
+    "amount": 2800,
+    "category": "entertainment",
+    "date": "2026-12-18",
+    "createdAt": "2026-12-18T09:28:00.000Z",
+    "updatedAt": "2026-12-18T09:28:00.000Z"
+  },
+  {
+    "id": "35801744-8812-487b-97ff-52dfab98622e",
+    "description": "Node.js course book",
+    "amount": 9500,
+    "category": "education",
+    "createdAt": "2026-12-19T09:35:00.000Z",
+    "updatedAt": "2026-12-19T09:35:00.000Z"
+  }
+]
